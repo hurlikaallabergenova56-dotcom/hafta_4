@@ -1,0 +1,53 @@
+create database loan;
+go
+
+
+use loan; 
+go 
+create table customer(
+customer_id int,
+customer_name char,
+adres date);
+
+ create table collector(
+ collector_id int,
+ collector_name char);
+ 
+ create table LoanContreact(
+ Contractd_id int,
+ DateContractd_Starts date,
+ DateContractd_ends date,
+ İnterstRate_ date,
+ LoanAmount date,
+ LoanPaymentAmountDue date,
+ LoanPaymentFrequency date,
+ LoanPaymentDueDate date);
+
+
+ create table Payment_Type(
+ payment_typecode int,
+ payment_typedeskription char);
+
+ 
+ create table Payment(
+ paymentid int,
+);
+
+use kk;
+go
+
+alter table LoanContreact
+add collectorİD int,
+add CustomerNumber int;
+
+
+use kk;
+go
+
+
+alter table LoanContreact
+add collectorİD int, CustomerNumber int;
+
+
+alter table payment
+add contractID int , payment_type_code int;
